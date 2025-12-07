@@ -1,0 +1,208 @@
+Uri: https://qwerty.com/
+File Name: C:\Downloaded Web Sites\qwerty.com\index.htm
+Content Type: text/html
+
+Uri: https://qwerty.com/about
+File Name: C:\Downloaded Web Sites\qwerty.com\about.html
+Content Type: text/html
+
+Uri: https://qwerty.com/apple-touch-icon.png
+File Name: C:\Downloaded Web Sites\qwerty.com\apple-touch-icon.png
+Content Type: image/png
+
+Uri: https://qwerty.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+File Name: C:\Downloaded Web Sites\qwerty.com\cdn-cgi\scripts\5c5dd728\cloudflare-static\email-decode.min.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/contacts
+File Name: C:\Downloaded Web Sites\qwerty.com\contacts.html
+Content Type: text/html
+
+Uri: https://qwerty.com/favicon-96x96.png
+File Name: C:\Downloaded Web Sites\qwerty.com\favicon-96x96.png
+Content Type: image/png
+
+Uri: https://qwerty.com/favicon.svg
+File Name: C:\Downloaded Web Sites\qwerty.com\favicon.svg
+Content Type: image/svg+xml
+
+Uri: https://qwerty.com/portfolio
+File Name: C:\Downloaded Web Sites\qwerty.com\portfolio.html
+Content Type: text/html
+
+Uri: https://qwerty.com/privacy-policy
+File Name: C:\Downloaded Web Sites\qwerty.com\privacy-policy.html
+Content Type: text/html
+
+Uri: https://qwerty.com/site.webmanifest
+File Name: C:\Downloaded Web Sites\qwerty.com\site.webmanifest
+Content Type: application/manifest+json
+
+Uri: https://qwerty.com/team
+File Name: C:\Downloaded Web Sites\qwerty.com\team.html
+Content Type: text/html
+
+Uri: https://qwerty.com/terms-conditions
+File Name: C:\Downloaded Web Sites\qwerty.com\terms-conditions.html
+Content Type: text/html
+
+Uri: https://qwerty.com/treasury
+File Name: C:\Downloaded Web Sites\qwerty.com\treasury.html
+Content Type: text/html
+
+Uri: https://qwerty.com/web-app-manifest-192x192.png
+File Name: C:\Downloaded Web Sites\qwerty.com\web-app-manifest-192x192.png
+Content Type: image/png
+
+Uri: https://qwerty.com/web-app-manifest-512x512.png
+File Name: C:\Downloaded Web Sites\qwerty.com\web-app-manifest-512x512.png
+Content Type: image/png
+
+Uri: https://qwerty.com/_nuxt/4nOSSxbW.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\4nOSSxbW.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/B5Xw8CcW.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\B5Xw8CcW.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/B6K4GK84.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\B6K4GK84.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/B76nRws_.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\B76nRws_.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/builds/meta/d777b183-0f25-40bc-b39c-551bd83131ed.json
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\builds\meta\d777b183-0f25-40bc-b39c-551bd83131ed.json
+Content Type: application/json
+
+Uri: https://qwerty.com/_nuxt/button.BYWNH72S.css
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\button.BYWNH72S.css
+Content Type: text/css
+
+Uri: https://qwerty.com/_nuxt/By5H9eoo.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\By5H9eoo.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/c-bg.DL59nIny.webp
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\c-bg.DL59nIny.webp
+Content Type: image/webp
+
+Uri: https://qwerty.com/_nuxt/C3EJqQ4K.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\C3EJqQ4K.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/C6iaaXCV.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\C6iaaXCV.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/Cvu0od9d.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\Cvu0od9d.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/CymTnSJb.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\CymTnSJb.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/D1gDI1iq.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\D1gDI1iq.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/D1Kzzpb-.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\D1Kzzpb-.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/DCRoSyI1.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\DCRoSyI1.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/DD5CnQG1.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\DD5CnQG1.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/decoration.CV42oKHA.webp
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\decoration.CV42oKHA.webp
+Content Type: image/webp
+
+Uri: https://qwerty.com/_nuxt/DkPT9y2U.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\DkPT9y2U.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/DLDja0Rq.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\DLDja0Rq.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/DmB9ir1F.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\DmB9ir1F.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/DPcagCCt.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\DPcagCCt.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/DW0cgx-y.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\DW0cgx-y.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/entry.DlfSfQg1.css
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\entry.DlfSfQg1.css
+Content Type: text/css
+
+Uri: https://qwerty.com/_nuxt/GWwzXFKi.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\GWwzXFKi.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/page-view.P7Jk2UQr.css
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\page-view.P7Jk2UQr.css
+Content Type: text/css
+
+Uri: https://qwerty.com/_nuxt/portfolio.BdMb5kpq.css
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\portfolio.BdMb5kpq.css
+Content Type: text/css
+
+Uri: https://qwerty.com/_nuxt/SKConcretica-Regular.BDn-mATt.woff2
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\SKConcretica-Regular.BDn-mATt.woff2
+Content Type: font/woff2
+
+Uri: https://qwerty.com/_nuxt/SKConcretica-Regular.CMWVOvNI.woff
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\SKConcretica-Regular.CMWVOvNI.woff
+Content Type: font/woff
+
+Uri: https://qwerty.com/_nuxt/t-2.DzPMoW4z.webp
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\t-2.DzPMoW4z.webp
+Content Type: image/webp
+
+Uri: https://qwerty.com/_nuxt/t-4.uYQMMc1x.webp
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\t-4.uYQMMc1x.webp
+Content Type: image/webp
+
+Uri: https://qwerty.com/_nuxt/t-5.bmk-F_GG.webp
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\t-5.bmk-F_GG.webp
+Content Type: image/webp
+
+Uri: https://qwerty.com/_nuxt/t-bg-2.B8AF2LoW.webp
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\t-bg-2.B8AF2LoW.webp
+Content Type: image/webp
+
+Uri: https://qwerty.com/_nuxt/t-bg.Dl7RjdxX.webp
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\t-bg.Dl7RjdxX.webp
+Content Type: image/webp
+
+Uri: https://qwerty.com/_nuxt/X2vwoQPV.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\X2vwoQPV.js
+Content Type: application/javascript
+
+Uri: https://qwerty.com/_nuxt/zXp48K1z.js
+File Name: C:\Downloaded Web Sites\qwerty.com\_nuxt\zXp48K1z.js
+Content Type: application/javascript
+
+Uri: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
+File Name: C:\Downloaded Web Sites\qwerty.com\beacon.min.js\vcd15cbe7772f49c399c6a5babf22c1241717689176015
+Content Type: text/javascript
+
+Uri: https://www.google.com/recaptcha/enterprise.js?render=6Lf0c1ArAAAAAFybBiJZziRChPX4cmOttTonciT5
+File Name: C:\Downloaded Web Sites\qwerty.com\recaptcha\enterprise.js
+Content Type: text/javascript
+
